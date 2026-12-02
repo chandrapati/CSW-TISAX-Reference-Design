@@ -371,9 +371,9 @@ Retain per incident:
 
 ## Related Frameworks in This Repository
 
-- [ISO/IEC 27001:2022](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/ISO-27001-2022/CSW-ISO27001-Technical-Runbook.md) — VDA ISA topic structure overlaps with ISO 27001 Annex A
-- [GDPR](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/GDPR/CSW-GDPR-Technical-Runbook.md) — relevant when Data Protection is in TISAX scope
-- [NIST SP 800-53 Rev 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Technical-Runbook.md) — useful technical control reference
+- [ISO/IEC 27001:2022](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/ISO-27001-2022/CSW-ISO27001-Reference-Design.md) — VDA ISA topic structure overlaps with ISO 27001 Annex A
+- [GDPR](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/GDPR/CSW-GDPR-Reference-Design.md) — relevant when Data Protection is in TISAX scope
+- [NIST SP 800-53 Rev 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Reference-Design.md) — useful technical control reference
 
 ---
 
@@ -389,4 +389,4 @@ Retain per incident:
 
 ---
 
-*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Mapping](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
+*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Reference-Designs](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
